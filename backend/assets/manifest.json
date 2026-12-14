@@ -1,0 +1,57 @@
+{
+  "models": [
+    {
+      "file": "backend/assets/face_detection_yunet_2023mar.onnx",
+      "bytes": 232589,
+      "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+    },
+    {
+      "file": "backend/assets/rapidocr/ch_PP-OCRv4_det_mobile.onnx",
+      "bytes": 4745517,
+      "sha256": "d2a7720d45a54257208b1e13e36a8479894cb74155a5efe29462512d42f49da9"
+    },
+    {
+      "file": "backend/assets/rapidocr/ch_PP-OCRv4_rec_mobile.onnx",
+      "bytes": 10857958,
+      "sha256": "48fc40f24f6d2a207a2b1091d3437eb3cc3eb6b676dc3ef9c37384005483683b"
+    },
+    {
+      "file": "backend/assets/rapidocr/ch_ppocr_mobile_v2.0_cls_mobile.onnx",
+      "bytes": 585532,
+      "sha256": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c"
+    },
+    {
+      "file": "backend/assets/plate/damo_resnet18.onnx",
+      "bytes": 40215954,
+      "sha256": "9ec4099e43d7f6d58d1763ca8e39fd966521f379048b3163341d2897f22ae642"
+    },
+    {
+      "file": "backend/assets/car_logo/exp4.onnx",
+      "bytes": 101704593,
+      "sha256": "d07ed46c4af78ce723cca2791fed2b77f224c4b36262eab3dc78a8ce483282a7"
+    }
+  ],
+  "sources": {
+    "ocr": "原工程自带的 RapidOCR 检测/方向/识别权重，复制后独立加载。",
+    "face": "OpenCV Zoo · YuNet 2023mar",
+    "plate": {
+      "model": "ModelScope damo/cv_resnet18_license-plate-detection_damo",
+      "source_sha256": "ea6c8f03933a09f76230f30c38a5f76b8e033b837cc1daee08baac1fa761c328",
+      "export": "scripts/export_plate.py",
+      "outputs": [
+        "confidence",
+        "corners",
+        "offset"
+      ]
+    },
+    "car_logo": {
+      "model": "heyongxian/yolo11-car-logo / car_logo_exp4/weights/best.pt",
+      "source_sha256": "b710d8af76023462833260f646b9b04f237f5bccc4e4017aaa443db93a08f658",
+      "category": "80 carlogo",
+      "export": "scripts/export_car_logo.py",
+      "outputs": [
+        "logos"
+      ]
+    }
+  }
+}

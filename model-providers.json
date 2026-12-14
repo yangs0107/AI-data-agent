@@ -1,0 +1,7 @@
+{
+  "default": "openai",
+  "providers": [
+    {"id":"openai","label":"OpenAI","protocol":"responses","model":"gpt-4.1-mini","base_url":"https://api.openai.com/v1","key_env":"OPENAI_API_KEY"},
+    {"id":"deepseek","label":"DeepSeek","protocol":"chat_completions","model":"deepseek-flash","base_url":"https://api.deepseek.com","key_env":"DEEPSEEK_API_KEY"}
+  ]
+}

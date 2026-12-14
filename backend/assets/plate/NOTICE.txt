@@ -1,0 +1,7 @@
+DAMO ResNet-18 license plate detection (ModelScope)
+Model: damo/cv_resnet18_license-plate-detection_damo
+https://modelscope.cn/models/damo/cv_resnet18_license-plate-detection_damo
+The supplied source model card declares Apache License 2.0.
+The network architecture credits CenterNet (MIT). This distribution contains the ONNX
+inference graph exported from the supplied weights, retaining heatmap, corner and offset heads.
+Source and output digests are recorded in the parent manifest.json.

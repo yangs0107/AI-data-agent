@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#132b30" />
+    <title>隐墨 · 离线文件工作台</title>
+    <link rel="icon" href="/static/workspace/ink.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/static/offline/workbench.css" />
+    <link rel="stylesheet" href="/static/preview/preview.css" />
+    <script type="module" src="/static/offline/workbench.js"></script>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="brand">
+        <img
+          class="logo"
+          width="38"
+          height="38"
+          src="/static/workspace/ink.svg"
+          alt=""
+        />
+        <div><strong>隐墨</strong><small>离线文件工作台</small></div>
+      </div>
+      <a
+        href="/"
+        style="color: #d5f0e7; text-decoration: none; padding: 12px 14px"
+        >← 返回聊天</a
+      >
+      <nav aria-label="主导航">
+        <button data-nav="home">工作台</button
+        ><button data-nav="jobs">任务记录</button
+        ><button data-nav="policies">规则库</button>
+      </nav>
+      <div class="sidefoot"><span class="lamp"></span>本地工作区</div>
+    </aside>
+    <main>
+      <header class="topbar">
+        <span id="crumb">工作区　/　工作台</span
+        ><span class="env" id="env">正在连接…</span>
+      </header>
+      <div id="workspace" class="workspace" aria-live="off"></div>
+    </main>
+    <div id="toast" role="status" hidden></div>
+    <dialog id="editor"></dialog>
+  </body>
+</html>

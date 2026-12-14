@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f5f8f7" />
+    <title>AI Native 数据脱敏平台</title>
+    <link rel="stylesheet" href="/static/chat/chat.css" />
+    <link rel="stylesheet" href="/static/workspace/portal.css" />
+    <link rel="stylesheet" href="/static/preview/preview.css" />
+    <link rel="stylesheet" href="/static/workspace/theme.css" />
+    <link rel="stylesheet" href="/static/extensions/extensions.css" />
+    <link rel="icon" href="/static/workspace/ink.svg" type="image/svg+xml" />
+    <script type="module" src="/static/chat/chat.js"></script>
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="rail" id="rail">
+        <a class="brand" href="#new"
+          ><img
+            class="ink-logo"
+            width="38"
+            height="38"
+            alt=""
+            src="/static/workspace/ink.svg"
+          />
+          <div>
+            <strong>隐墨</strong><small>AI Native 数据脱敏平台</small>
+          </div></a
+        >
+        <small class="rail-caption">工作空间</small>
+        <nav aria-label="工作空间">
+          <button class="nav active" data-nav="chat">
+            <span data-icon="chat"></span>聊天
+          </button>
+          <button class="nav" data-nav="automations">
+            <span data-icon="bolt"></span>自动化任务
+          </button>
+          <button class="nav" data-nav="files">
+            <span data-icon="folder"></span>Agent工作后台
+          </button>
+          <button class="nav" data-nav="rules">
+            <span data-icon="book"></span>Agent 能力中心
+          </button>
+        </nav>
+        <div class="ext-shortcuts" aria-label="扩展管理">
+          <a href="#rules/skills" data-section="skills"
+            ><span data-icon="skill"></span>Skills</a
+          >
+          <a href="#rules/mcp" data-section="mcp"
+            ><span data-icon="plug"></span>MCP</a
+          >
+        </div>
+        <div class="histlabel">
+          <button class="hist-toggle" id="toggleHistory" aria-expanded="true">
+            ⌄ 对话历史</button
+          ><button class="text-button" id="newChat">＋ 新建对话</button
+          ><button id="findHistory" class="iconbutton" aria-label="搜索对话">
+            <span data-icon="search"></span>
+          </button>
+        </div>
+        <input
+          id="historySearch"
+          class="search"
+          placeholder="搜索提问、答复或文件名"
+          maxlength="120"
+          aria-label="搜索历史"
+          hidden
+        />
+        <div id="history" class="history"></div>
+        <button type="button" id="archiveToggle" aria-pressed="false">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 4h18v5H3zM5 9v11h14V9M10 13h4" />
+          </svg>
+          <span>已归档</span>
+        </button>
+        <div class="localfoot">
+          <span class="local-avatar" data-icon="layers"></span>
+          <div>
+            <strong>本地工作空间</strong
+            ><small>个人工作区　<span id="buildVersion"></span></small>
+          </div>
+          <span class="dot"></span>
+        </div>
+      </aside>
+      <button id="scrim" class="scrim" aria-label="关闭侧栏" hidden></button>
+      <main class="main">
+        <header>
+          <div class="crumb">
+            <button id="menu" class="iconbutton mobile" aria-label="打开导航">
+              <span data-icon="menu"></span></button
+            ><span data-icon="layers"></span><span>工作空间</span><em>/</em
+            ><strong id="where" role="heading" aria-level="1">聊天</strong>
+          </div>
+          <span class="online" id="online">连接中</span>
+        </header>
+        <section id="chatView" class="chatview fresh">
+          <div class="chat-panel">
+            <div class="conversation-head">
+              <h2 id="conversationTitle">新对话</h2>
+            </div>
+            <div class="scroll" id="scroll">
+              <div class="welcome" id="welcome">
+                <img
+                  src="/static/workspace/ink.svg"
+                  class="ink-hero"
+                  alt=""
+                  width="54"
+                  height="54"
+                />
+                <h1>你想交付一份怎样的文件？</h1>
+                <p>
+                  上传
+                  Excel、Word、PPTX、PDF、图片或视频，也可以粘贴原文。你可以先检查，再决定怎么处理。
+                </p>
+              </div>
+              <div
+                class="stream"
+                id="stream"
+                role="log"
+                aria-label="对话消息"
+              ></div>
+            </div>
+            <div id="archivedNotice" hidden>
+              <span>已归档 · 恢复后可继续对话</span>
+              <button type="button" class="act" id="restoreCurrent">
+                恢复对话
+              </button>
+            </div>
+            <div class="compose-zone">
+              <div id="offlineNotice" class="offline-notice" hidden>
+                <span>还没有配置聊天模型，隐私预览仍可使用。</span>
+                <a href="/workbench" target="_blank" rel="noopener"
+                  >打开离线文件工具 ↗</a
+                >
+              </div>
+              <form id="composer" class="composer">
+                <div id="attached" class="attached"></div>
+                <div id="selectedExtensions" aria-live="polite"></div>
+                <label id="bundleChoice" hidden>
+                  <input type="checkbox" id="bundleOnly" /><span
+                    id="bundleLabel"
+                    >全部核验并放行后才打包</span
+                  >
+                  <small>单份文件按各自的复核状态下载</small>
+                </label>
+                <div id="inspectionHint" role="status" hidden>
+                  本轮只检查附件。文件会保存在本机，不生成副本或触发自动化。
+                </div>
+                <textarea
+                  id="prompt"
+                  aria-label="脱敏要求"
+                  rows="2"
+                  placeholder="描述处理要求，也可以直接粘贴需要脱敏的文字…"
+                  maxlength="64000"
+                ></textarea>
+                <div class="toolbar">
+                  <div class="tools">
+                    <button type="button" class="attach" id="chooseFile">
+                      <span data-icon="clip"></span
+                      ><span>上传附件</span></button
+                    ><input type="file" id="upload" multiple hidden /><select
+                      id="sourcePick"
+                      class="source-picker"
+                      aria-label="选择已有附件"
+                    >
+                      <option value="">选择已有附件</option></select
+                    ><button
+                      type="button"
+                      id="inspectOnly"
+                      class="attach"
+                      aria-pressed="false"
+                      aria-describedby="inspectionHint"
+                      title="仅限本轮，不生成副本"
+                    >
+                      <span data-icon="eye"></span>仅检查</button
+                    ><button
+                      type="button"
+                      id="chooseExtensions"
+                      class="attach"
+                      aria-pressed="false"
+                      aria-haspopup="dialog"
+                      title="选择本轮 Skill 或 MCP 工具（Ctrl + .）"
+                      aria-keyshortcuts="Control+."
+                    >
+                      <span data-icon="skill"></span>扩展</button
+                    ><span class="divider"></span
+                    ><label class="model"
+                      ><span data-icon="spark"></span
+                      ><select id="mode" aria-label="模型接入"></select
+                    ></label>
+                    <button
+                      type="button"
+                      id="manageModels"
+                      class="attach"
+                      title="配置模型服务"
+                    >
+                      模型接入
+                    </button>
+                    <button
+                      type="button"
+                      id="privacyPreview"
+                      class="attach"
+                      title="在本机查看本次提问与附件代号"
+                    >
+                      <span data-icon="proof"></span>隐私预览
+                    </button>
+                  </div>
+                  <button
+                    class="send"
+                    id="send"
+                    type="submit"
+                    aria-label="发送消息"
+                  >
+                    <span>发送</span><span data-icon="up"></span>
+                  </button>
+                  <button id="stopTurn" type="button" class="stop-turn" hidden>
+                    <span>停止处理</span>
+                  </button>
+                </div>
+              </form>
+              <div id="suggestions" class="suggestions">
+                <div class="trylabel">试用示例</div>
+                <div class="examples">
+                  <button data-sample="document">
+                    <span class="example-icon" data-icon="doc"></span
+                    ><span
+                      ><strong>外发联系清单</strong
+                      ><small>遮挡联系方式，保留工单号</small></span
+                    ><span class="go">↗</span>
+                  </button>
+                  <button data-sample="image">
+                    <span class="example-icon lilac" data-icon="image"></span
+                    ><span
+                      ><strong>清理图片信息</strong
+                      ><small>按检测结果选择遮挡目标</small></span
+                    ><span class="go">↗</span>
+                  </button>
+                  <button data-sample="video">
+                    <span class="example-icon amber" data-icon="video"></span
+                    ><span
+                      ><strong>处理视频片段</strong
+                      ><small>按时间和画面位置遮挡</small></span
+                    ><span class="go">↗</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="library" class="library" hidden></section>
+      </main>
+    </div>
+    <div
+      id="chatActions"
+      popover="auto"
+      role="group"
+      aria-label="对话操作"
+    ></div>
+    <dialog id="dialog">
+      <div class="dialoghead">
+        <h2 id="dialogTitle"></h2>
+        <button id="closeDialog" class="iconbutton" aria-label="关闭">
+          <span data-icon="close"></span>
+        </button>
+      </div>
+      <div id="dialogBody"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

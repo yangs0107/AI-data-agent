@@ -1,0 +1,3092 @@
+{
+  "mode": "full",
+  "build": "a354fe7a5ca2ddb68b4e39512af350a9501e9b7879ed42ad6a68238802696c37",
+  "created": 1797149457.722218,
+  "finished": 1797149836.7475684,
+  "checked": 268,
+  "total": 268,
+  "passed": 268,
+  "groups": {
+    "agent": {
+      "total": 13,
+      "checked": 13,
+      "passed": 13
+    },
+    "text": {
+      "total": 172,
+      "checked": 172,
+      "passed": 172
+    },
+    "linkage": {
+      "total": 2,
+      "checked": 2,
+      "passed": 2
+    },
+    "cards": {
+      "total": 48,
+      "checked": 48,
+      "passed": 48
+    },
+    "forms": {
+      "total": 28,
+      "checked": 28,
+      "passed": 28
+    },
+    "files": {
+      "total": 4,
+      "checked": 4,
+      "passed": 4
+    },
+    "video": {
+      "total": 1,
+      "checked": 1,
+      "passed": 1
+    }
+  },
+  "metrics": {
+    "text_leak_rate": {
+      "label": "文本漏遮率",
+      "numerator": 0,
+      "denominator": 246,
+      "value": 0.0,
+      "reason": ""
+    },
+    "text_recall": {
+      "label": "文本召回率",
+      "numerator": 246,
+      "denominator": 246,
+      "value": 1.0,
+      "reason": ""
+    },
+    "text_overmask_rate": {
+      "label": "文本误遮率",
+      "numerator": 0,
+      "denominator": 102,
+      "value": 0.0,
+      "reason": ""
+    },
+    "text_preservation": {
+      "label": "正常内容保留率",
+      "numerator": 102,
+      "denominator": 102,
+      "value": 1.0,
+      "reason": ""
+    },
+    "video_frame_leak_rate": {
+      "label": "视频目标漏遮帧率",
+      "numerator": 0,
+      "denominator": 24,
+      "value": 0.0,
+      "reason": ""
+    }
+  },
+  "rows": [
+    {
+      "group": "agent",
+      "name": "只查车标时不采纳模型误选的车牌",
+      "passed": true,
+      "note": "",
+      "ms": 1656.29,
+      "measurements": null
+    },
+    {
+      "group": "agent",
+      "name": "车标和车牌缺少命中时禁止交付",
+      "passed": true,
+      "note": "",
+      "ms": 4603.15,
+      "measurements": null
+    },
+    {
+      "group": "agent",
+      "name": "咨询附件上限时纠正不实回复",
+      "passed": true,
+      "note": "",
+      "ms": 192.93,
+      "measurements": null
+    },
+    {
+      "group": "agent",
+      "name": "只读检查只提供查询工具",
+      "passed": true,
+      "note": "",
+      "ms": 291.99,
+      "measurements": null
+    },
+    {
+      "group": "agent",
+      "name": "历史报告按实测数量答复",
+      "passed": true,
+      "note": "",
+      "ms": 455.41,
+      "measurements": null
+    },
+    {
+      "group": "agent",
+      "name": "未交付时拦截虚构的下载提示",
+      "passed": true,
+      "note": "",
+      "ms": 207.4,
+      "measurements": null
+    },
+    {
+      "group": "agent",
+      "name": "实际生成、核验并回读副本",
+      "passed": true,
+      "note": "",
+      "ms": 412.57,
+      "measurements": null
+    },
+    {
+      "group": "agent",
+      "name": "按需加载 Skill 与参考资料",
+      "passed": true,
+      "note": "",
+      "ms": 393.46,
+      "measurements": null
+    },
+    {
+      "group": "agent",
+      "name": "强制复核时阻止直接下载",
+      "passed": true,
+      "note": "",
+      "ms": 347.72,
+      "measurements": null
+    },
+    {
+      "group": "agent",
+      "name": "停用的 Skill 拒绝旧选择",
+      "passed": true,
+      "note": "",
+      "ms": 69.65,
+      "measurements": null
+    },
+    {
+      "group": "agent",
+      "name": "MCP 授权撤销后拒绝旧选择",
+      "passed": true,
+      "note": "",
+      "ms": 45.83,
+      "measurements": null
+    },
+    {
+      "group": "agent",
+      "name": "部分成功时拦截整批打包",
+      "passed": true,
+      "note": "",
+      "ms": 464.86,
+      "measurements": null
+    },
+    {
+      "group": "agent",
+      "name": "连续重复的工具请求自动停止",
+      "passed": true,
+      "note": "",
+      "ms": 150.23,
+      "measurements": null
+    },
+    {
+      "group": "text",
+      "name": "contact-roles",
+      "passed": true,
+      "note": "",
+      "ms": 1.65,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 3,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "contact-slash",
+      "passed": true,
+      "note": "",
+      "ms": 0.41,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "contact-consignee",
+      "passed": true,
+      "note": "",
+      "ms": 0.32,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 2,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "contact-department",
+      "passed": true,
+      "note": "",
+      "ms": 0.3,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 2,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "contact-team",
+      "passed": true,
+      "note": "",
+      "ms": 0.29,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 2,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "contact-latin",
+      "passed": true,
+      "note": "",
+      "ms": 0.64,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "contact-address",
+      "passed": true,
+      "note": "",
+      "ms": 0.32,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "contact-room",
+      "passed": true,
+      "note": "",
+      "ms": 0.26,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-0-0",
+      "passed": true,
+      "note": "",
+      "ms": 0.21,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-0-1",
+      "passed": true,
+      "note": "",
+      "ms": 0.2,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-0-2",
+      "passed": true,
+      "note": "",
+      "ms": 0.23,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-0-3",
+      "passed": true,
+      "note": "",
+      "ms": 0.21,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-0-4",
+      "passed": true,
+      "note": "",
+      "ms": 0.23,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-0-5",
+      "passed": true,
+      "note": "",
+      "ms": 0.2,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-0-6",
+      "passed": true,
+      "note": "",
+      "ms": 0.26,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-0-7",
+      "passed": true,
+      "note": "",
+      "ms": 0.23,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-0-8",
+      "passed": true,
+      "note": "",
+      "ms": 0.23,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-0-9",
+      "passed": true,
+      "note": "",
+      "ms": 0.22,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-0-10",
+      "passed": true,
+      "note": "",
+      "ms": 0.25,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-1-0",
+      "passed": true,
+      "note": "",
+      "ms": 0.22,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-1-1",
+      "passed": true,
+      "note": "",
+      "ms": 0.2,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-1-2",
+      "passed": true,
+      "note": "",
+      "ms": 0.21,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-1-3",
+      "passed": true,
+      "note": "",
+      "ms": 0.21,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-1-4",
+      "passed": true,
+      "note": "",
+      "ms": 0.28,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-1-5",
+      "passed": true,
+      "note": "",
+      "ms": 0.2,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-1-6",
+      "passed": true,
+      "note": "",
+      "ms": 0.19,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-1-7",
+      "passed": true,
+      "note": "",
+      "ms": 0.2,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-1-8",
+      "passed": true,
+      "note": "",
+      "ms": 0.23,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-1-9",
+      "passed": true,
+      "note": "",
+      "ms": 0.2,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-1-10",
+      "passed": true,
+      "note": "",
+      "ms": 0.2,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-2-0",
+      "passed": true,
+      "note": "",
+      "ms": 0.26,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-2-1",
+      "passed": true,
+      "note": "",
+      "ms": 0.28,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-2-2",
+      "passed": true,
+      "note": "",
+      "ms": 0.26,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-2-3",
+      "passed": true,
+      "note": "",
+      "ms": 0.28,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-2-4",
+      "passed": true,
+      "note": "",
+      "ms": 0.26,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-2-5",
+      "passed": true,
+      "note": "",
+      "ms": 0.27,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-2-6",
+      "passed": true,
+      "note": "",
+      "ms": 0.25,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-2-7",
+      "passed": true,
+      "note": "",
+      "ms": 0.25,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-2-8",
+      "passed": true,
+      "note": "",
+      "ms": 0.26,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-2-9",
+      "passed": true,
+      "note": "",
+      "ms": 0.3,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-2-10",
+      "passed": true,
+      "note": "",
+      "ms": 0.26,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-3-0",
+      "passed": true,
+      "note": "",
+      "ms": 0.24,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-3-1",
+      "passed": true,
+      "note": "",
+      "ms": 0.47,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-3-2",
+      "passed": true,
+      "note": "",
+      "ms": 0.33,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-3-3",
+      "passed": true,
+      "note": "",
+      "ms": 0.3,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-3-4",
+      "passed": true,
+      "note": "",
+      "ms": 0.32,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-3-5",
+      "passed": true,
+      "note": "",
+      "ms": 0.29,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-3-6",
+      "passed": true,
+      "note": "",
+      "ms": 0.31,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-3-7",
+      "passed": true,
+      "note": "",
+      "ms": 0.27,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-3-8",
+      "passed": true,
+      "note": "",
+      "ms": 0.32,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-3-9",
+      "passed": true,
+      "note": "",
+      "ms": 0.26,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-3-10",
+      "passed": true,
+      "note": "",
+      "ms": 0.56,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-4-0",
+      "passed": true,
+      "note": "",
+      "ms": 0.67,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-4-1",
+      "passed": true,
+      "note": "",
+      "ms": 0.39,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-4-2",
+      "passed": true,
+      "note": "",
+      "ms": 0.64,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-4-3",
+      "passed": true,
+      "note": "",
+      "ms": 0.38,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-4-4",
+      "passed": true,
+      "note": "",
+      "ms": 0.37,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-4-5",
+      "passed": true,
+      "note": "",
+      "ms": 0.4,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-4-6",
+      "passed": true,
+      "note": "",
+      "ms": 0.35,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-4-7",
+      "passed": true,
+      "note": "",
+      "ms": 0.32,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-4-8",
+      "passed": true,
+      "note": "",
+      "ms": 0.34,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-4-9",
+      "passed": true,
+      "note": "",
+      "ms": 0.29,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-4-10",
+      "passed": true,
+      "note": "",
+      "ms": 0.3,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-5-0",
+      "passed": true,
+      "note": "",
+      "ms": 0.91,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-5-1",
+      "passed": true,
+      "note": "",
+      "ms": 0.4,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-5-2",
+      "passed": true,
+      "note": "",
+      "ms": 0.32,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-5-3",
+      "passed": true,
+      "note": "",
+      "ms": 0.34,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-5-4",
+      "passed": true,
+      "note": "",
+      "ms": 0.38,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-5-5",
+      "passed": true,
+      "note": "",
+      "ms": 0.3,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-5-6",
+      "passed": true,
+      "note": "",
+      "ms": 0.31,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-5-7",
+      "passed": true,
+      "note": "",
+      "ms": 0.39,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-5-8",
+      "passed": true,
+      "note": "",
+      "ms": 0.35,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-5-9",
+      "passed": true,
+      "note": "",
+      "ms": 0.33,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "mobile-5-10",
+      "passed": true,
+      "note": "",
+      "ms": 0.33,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "record-0",
+      "passed": true,
+      "note": "",
+      "ms": 0.24,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "record-1",
+      "passed": true,
+      "note": "",
+      "ms": 0.22,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "record-2",
+      "passed": true,
+      "note": "",
+      "ms": 0.37,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "record-3",
+      "passed": true,
+      "note": "",
+      "ms": 0.26,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "record-4",
+      "passed": true,
+      "note": "",
+      "ms": 0.26,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "record-5",
+      "passed": true,
+      "note": "",
+      "ms": 0.36,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "record-6",
+      "passed": true,
+      "note": "",
+      "ms": 0.36,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "record-7",
+      "passed": true,
+      "note": "",
+      "ms": 0.32,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "record-8",
+      "passed": true,
+      "note": "",
+      "ms": 0.26,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "record-9",
+      "passed": true,
+      "note": "",
+      "ms": 0.2,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "record-10",
+      "passed": true,
+      "note": "",
+      "ms": 0.27,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "record-11",
+      "passed": true,
+      "note": "",
+      "ms": 0.27,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "record-12",
+      "passed": true,
+      "note": "",
+      "ms": 0.65,
+      "measurements": {
+        "targets": 3,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "record-13",
+      "passed": true,
+      "note": "",
+      "ms": 0.31,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "record-14",
+      "passed": true,
+      "note": "",
+      "ms": 0.28,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "record-15",
+      "passed": true,
+      "note": "",
+      "ms": 0.31,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "record-16",
+      "passed": true,
+      "note": "",
+      "ms": 0.5,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "record-17",
+      "passed": true,
+      "note": "",
+      "ms": 0.31,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "record-18",
+      "passed": true,
+      "note": "",
+      "ms": 0.36,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-0",
+      "passed": true,
+      "note": "",
+      "ms": 0.27,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-1",
+      "passed": true,
+      "note": "",
+      "ms": 0.25,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-2",
+      "passed": true,
+      "note": "",
+      "ms": 0.23,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-3",
+      "passed": true,
+      "note": "",
+      "ms": 0.24,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-4",
+      "passed": true,
+      "note": "",
+      "ms": 0.2,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-5",
+      "passed": true,
+      "note": "",
+      "ms": 0.2,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-6",
+      "passed": true,
+      "note": "",
+      "ms": 0.19,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-7",
+      "passed": true,
+      "note": "",
+      "ms": 0.2,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-8",
+      "passed": true,
+      "note": "",
+      "ms": 0.18,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-9",
+      "passed": true,
+      "note": "",
+      "ms": 0.17,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-10",
+      "passed": true,
+      "note": "",
+      "ms": 0.21,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-11",
+      "passed": true,
+      "note": "",
+      "ms": 0.2,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-12",
+      "passed": true,
+      "note": "",
+      "ms": 0.23,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-13",
+      "passed": true,
+      "note": "",
+      "ms": 0.2,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-14",
+      "passed": true,
+      "note": "",
+      "ms": 0.19,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-15",
+      "passed": true,
+      "note": "",
+      "ms": 0.19,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-16",
+      "passed": true,
+      "note": "",
+      "ms": 0.32,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-17",
+      "passed": true,
+      "note": "",
+      "ms": 0.28,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-18",
+      "passed": true,
+      "note": "",
+      "ms": 0.23,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-19",
+      "passed": true,
+      "note": "",
+      "ms": 0.22,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-20",
+      "passed": true,
+      "note": "",
+      "ms": 0.24,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-21",
+      "passed": true,
+      "note": "",
+      "ms": 0.31,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-22",
+      "passed": true,
+      "note": "",
+      "ms": 0.25,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-23",
+      "passed": true,
+      "note": "",
+      "ms": 0.3,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-24",
+      "passed": true,
+      "note": "",
+      "ms": 0.26,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-25",
+      "passed": true,
+      "note": "",
+      "ms": 0.26,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-26",
+      "passed": true,
+      "note": "",
+      "ms": 0.28,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-27",
+      "passed": true,
+      "note": "",
+      "ms": 0.34,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "typed-28",
+      "passed": true,
+      "note": "",
+      "ms": 0.3,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "names-phone-ticket",
+      "passed": true,
+      "note": "",
+      "ms": 0.36,
+      "measurements": {
+        "targets": 3,
+        "missed": 0,
+        "controls": 2,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "names-desk",
+      "passed": true,
+      "note": "",
+      "ms": 0.36,
+      "measurements": {
+        "targets": 3,
+        "missed": 0,
+        "controls": 2,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "names-commas",
+      "passed": true,
+      "note": "",
+      "ms": 0.3,
+      "measurements": {
+        "targets": 3,
+        "missed": 0,
+        "controls": 2,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-0",
+      "passed": true,
+      "note": "",
+      "ms": 0.25,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-1",
+      "passed": true,
+      "note": "",
+      "ms": 0.32,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-2",
+      "passed": true,
+      "note": "",
+      "ms": 0.22,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-3",
+      "passed": true,
+      "note": "",
+      "ms": 0.24,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-4",
+      "passed": true,
+      "note": "",
+      "ms": 0.24,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-5",
+      "passed": true,
+      "note": "",
+      "ms": 0.27,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-6",
+      "passed": true,
+      "note": "",
+      "ms": 0.23,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-7",
+      "passed": true,
+      "note": "",
+      "ms": 0.22,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-8",
+      "passed": true,
+      "note": "",
+      "ms": 0.23,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-9",
+      "passed": true,
+      "note": "",
+      "ms": 0.25,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-10",
+      "passed": true,
+      "note": "",
+      "ms": 0.25,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-11",
+      "passed": true,
+      "note": "",
+      "ms": 0.26,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-12",
+      "passed": true,
+      "note": "",
+      "ms": 0.23,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-13",
+      "passed": true,
+      "note": "",
+      "ms": 0.24,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-14",
+      "passed": true,
+      "note": "",
+      "ms": 0.34,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-15",
+      "passed": true,
+      "note": "",
+      "ms": 0.25,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-16",
+      "passed": true,
+      "note": "",
+      "ms": 0.23,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-17",
+      "passed": true,
+      "note": "",
+      "ms": 0.46,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-18",
+      "passed": true,
+      "note": "",
+      "ms": 0.31,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-19",
+      "passed": true,
+      "note": "",
+      "ms": 0.26,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-20",
+      "passed": true,
+      "note": "",
+      "ms": 0.25,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "control-21",
+      "passed": true,
+      "note": "",
+      "ms": 0.27,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "csv-0",
+      "passed": true,
+      "note": "",
+      "ms": 0.87,
+      "measurements": {
+        "targets": 3,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "json-0",
+      "passed": true,
+      "note": "",
+      "ms": 0.57,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "json-nested-0",
+      "passed": true,
+      "note": "",
+      "ms": 0.36,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "jsonl-0",
+      "passed": true,
+      "note": "",
+      "ms": 0.35,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "tsv-0",
+      "passed": true,
+      "note": "",
+      "ms": 0.42,
+      "measurements": {
+        "targets": 3,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "csv-1",
+      "passed": true,
+      "note": "",
+      "ms": 0.39,
+      "measurements": {
+        "targets": 3,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "json-1",
+      "passed": true,
+      "note": "",
+      "ms": 0.62,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "json-nested-1",
+      "passed": true,
+      "note": "",
+      "ms": 0.42,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "jsonl-1",
+      "passed": true,
+      "note": "",
+      "ms": 0.37,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "tsv-1",
+      "passed": true,
+      "note": "",
+      "ms": 0.63,
+      "measurements": {
+        "targets": 3,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "csv-2",
+      "passed": true,
+      "note": "",
+      "ms": 0.89,
+      "measurements": {
+        "targets": 3,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "json-2",
+      "passed": true,
+      "note": "",
+      "ms": 0.83,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "json-nested-2",
+      "passed": true,
+      "note": "",
+      "ms": 0.39,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "jsonl-2",
+      "passed": true,
+      "note": "",
+      "ms": 0.47,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "tsv-2",
+      "passed": true,
+      "note": "",
+      "ms": 0.44,
+      "measurements": {
+        "targets": 3,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "csv-3",
+      "passed": true,
+      "note": "",
+      "ms": 0.56,
+      "measurements": {
+        "targets": 3,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "json-3",
+      "passed": true,
+      "note": "",
+      "ms": 0.45,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "json-nested-3",
+      "passed": true,
+      "note": "",
+      "ms": 0.37,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "jsonl-3",
+      "passed": true,
+      "note": "",
+      "ms": 0.35,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "tsv-3",
+      "passed": true,
+      "note": "",
+      "ms": 0.41,
+      "measurements": {
+        "targets": 3,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "csv-4",
+      "passed": true,
+      "note": "",
+      "ms": 0.38,
+      "measurements": {
+        "targets": 3,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "json-4",
+      "passed": true,
+      "note": "",
+      "ms": 0.39,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "json-nested-4",
+      "passed": true,
+      "note": "",
+      "ms": 0.34,
+      "measurements": {
+        "targets": 1,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "jsonl-4",
+      "passed": true,
+      "note": "",
+      "ms": 0.33,
+      "measurements": {
+        "targets": 2,
+        "missed": 0,
+        "controls": 0,
+        "altered": 0
+      }
+    },
+    {
+      "group": "text",
+      "name": "tsv-4",
+      "passed": true,
+      "note": "",
+      "ms": 0.39,
+      "measurements": {
+        "targets": 3,
+        "missed": 0,
+        "controls": 1,
+        "altered": 0
+      }
+    },
+    {
+      "group": "linkage",
+      "name": "same-project",
+      "passed": true,
+      "note": "",
+      "ms": 147.67,
+      "measurements": null
+    },
+    {
+      "group": "linkage",
+      "name": "different-projects",
+      "passed": true,
+      "note": "",
+      "ms": 164.47,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-0-0",
+      "passed": true,
+      "note": "",
+      "ms": 4174.29,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-0-1",
+      "passed": true,
+      "note": "",
+      "ms": 1939.42,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-0-2",
+      "passed": true,
+      "note": "",
+      "ms": 2184.46,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-0-3",
+      "passed": true,
+      "note": "",
+      "ms": 2255.4,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-0-4",
+      "passed": true,
+      "note": "",
+      "ms": 2318.36,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-0-5",
+      "passed": true,
+      "note": "",
+      "ms": 2614.1,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-0-6",
+      "passed": true,
+      "note": "",
+      "ms": 2015.25,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-0-7",
+      "passed": true,
+      "note": "",
+      "ms": 2801.89,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-0-8",
+      "passed": true,
+      "note": "",
+      "ms": 2920.7,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-0-9",
+      "passed": true,
+      "note": "",
+      "ms": 3012.58,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-0-10",
+      "passed": true,
+      "note": "",
+      "ms": 2317.92,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-0-11",
+      "passed": true,
+      "note": "",
+      "ms": 3040.81,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-1-0",
+      "passed": true,
+      "note": "",
+      "ms": 3503.55,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-1-1",
+      "passed": true,
+      "note": "",
+      "ms": 3231.34,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-1-2",
+      "passed": true,
+      "note": "",
+      "ms": 3193.97,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-1-3",
+      "passed": true,
+      "note": "",
+      "ms": 2237.48,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-1-4",
+      "passed": true,
+      "note": "",
+      "ms": 2821.17,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-1-5",
+      "passed": true,
+      "note": "",
+      "ms": 3506.69,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-1-6",
+      "passed": true,
+      "note": "",
+      "ms": 2599.7,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-1-7",
+      "passed": true,
+      "note": "",
+      "ms": 3562.09,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-1-8",
+      "passed": true,
+      "note": "",
+      "ms": 2790.51,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-1-9",
+      "passed": true,
+      "note": "",
+      "ms": 3498.85,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-1-10",
+      "passed": true,
+      "note": "",
+      "ms": 2327.34,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-1-11",
+      "passed": true,
+      "note": "",
+      "ms": 3278.54,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-2-0",
+      "passed": true,
+      "note": "",
+      "ms": 4025.49,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-2-1",
+      "passed": true,
+      "note": "",
+      "ms": 2693.03,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-2-2",
+      "passed": true,
+      "note": "",
+      "ms": 2515.58,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-2-3",
+      "passed": true,
+      "note": "",
+      "ms": 2615.65,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-2-4",
+      "passed": true,
+      "note": "",
+      "ms": 3033.2,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-2-5",
+      "passed": true,
+      "note": "",
+      "ms": 3850.84,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-2-6",
+      "passed": true,
+      "note": "",
+      "ms": 2864.65,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-2-7",
+      "passed": true,
+      "note": "",
+      "ms": 4142.94,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-2-8",
+      "passed": true,
+      "note": "",
+      "ms": 3451.02,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-2-9",
+      "passed": true,
+      "note": "",
+      "ms": 4675.09,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-2-10",
+      "passed": true,
+      "note": "",
+      "ms": 3139.78,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-2-11",
+      "passed": true,
+      "note": "",
+      "ms": 2938.64,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-3-0",
+      "passed": true,
+      "note": "",
+      "ms": 4467.32,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-3-1",
+      "passed": true,
+      "note": "",
+      "ms": 3560.82,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-3-2",
+      "passed": true,
+      "note": "",
+      "ms": 3428.25,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-3-3",
+      "passed": true,
+      "note": "",
+      "ms": 3339.45,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-3-4",
+      "passed": true,
+      "note": "",
+      "ms": 3787.12,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-3-5",
+      "passed": true,
+      "note": "",
+      "ms": 4480.36,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-3-6",
+      "passed": true,
+      "note": "",
+      "ms": 3420.53,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-3-7",
+      "passed": true,
+      "note": "",
+      "ms": 5462.03,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-3-8",
+      "passed": true,
+      "note": "",
+      "ms": 4155.97,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-3-9",
+      "passed": true,
+      "note": "",
+      "ms": 4750.51,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-3-10",
+      "passed": true,
+      "note": "",
+      "ms": 4192.46,
+      "measurements": null
+    },
+    {
+      "group": "cards",
+      "name": "card-3-11",
+      "passed": true,
+      "note": "",
+      "ms": 2713.57,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "desktop",
+      "passed": true,
+      "note": "",
+      "ms": 6266.6,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "phone-low-resolution",
+      "passed": true,
+      "note": "",
+      "ms": 4325.11,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "phone-compact",
+      "passed": true,
+      "note": "",
+      "ms": 3822.93,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "pale-tilt",
+      "passed": true,
+      "note": "",
+      "ms": 3709.29,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "portrait-ticket",
+      "passed": true,
+      "note": "",
+      "ms": 3842.65,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "dark",
+      "passed": true,
+      "note": "",
+      "ms": 3008.52,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "pale",
+      "passed": true,
+      "note": "",
+      "ms": 3994.61,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "quarter",
+      "passed": true,
+      "note": "",
+      "ms": 3756.14,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "inverted",
+      "passed": true,
+      "note": "",
+      "ms": 3435.77,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "sideways",
+      "passed": true,
+      "note": "",
+      "ms": 3665.3,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "tilt",
+      "passed": true,
+      "note": "",
+      "ms": 4917.84,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "camera",
+      "passed": true,
+      "note": "",
+      "ms": 3781.68,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "oblique",
+      "passed": true,
+      "note": "",
+      "ms": 4301.24,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "compressed",
+      "passed": true,
+      "note": "",
+      "ms": 4278.98,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "small",
+      "passed": true,
+      "note": "",
+      "ms": 4012.21,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "large",
+      "passed": true,
+      "note": "",
+      "ms": 11985.32,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "low-light",
+      "passed": true,
+      "note": "",
+      "ms": 3343.74,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "dot-matrix",
+      "passed": true,
+      "note": "",
+      "ms": 5835.43,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "wide-form",
+      "passed": true,
+      "note": "",
+      "ms": 2770.46,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "soft",
+      "passed": true,
+      "note": "",
+      "ms": 3492.9,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "copy",
+      "passed": true,
+      "note": "",
+      "ms": 3342.41,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "mobile",
+      "passed": true,
+      "note": "",
+      "ms": 3805.36,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "angled-wide",
+      "passed": true,
+      "note": "",
+      "ms": 4250.24,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "dark-portrait",
+      "passed": true,
+      "note": "",
+      "ms": 3787.79,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "dense-portrait",
+      "passed": true,
+      "note": "",
+      "ms": 4043.37,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "form-upside-down",
+      "passed": true,
+      "note": "",
+      "ms": 5439.63,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "thin-print",
+      "passed": true,
+      "note": "",
+      "ms": 3792.8,
+      "measurements": null
+    },
+    {
+      "group": "forms",
+      "name": "mobile-gray",
+      "passed": true,
+      "note": "",
+      "ms": 2863.63,
+      "measurements": null
+    },
+    {
+      "group": "files",
+      "name": "service-contacts.xlsx",
+      "passed": true,
+      "note": "",
+      "ms": 218.45,
+      "measurements": null
+    },
+    {
+      "group": "files",
+      "name": "service-record.docx",
+      "passed": true,
+      "note": "",
+      "ms": 3379.72,
+      "measurements": null
+    },
+    {
+      "group": "files",
+      "name": "service-record.pdf",
+      "passed": true,
+      "note": "",
+      "ms": 4717.78,
+      "measurements": null
+    },
+    {
+      "group": "files",
+      "name": "service-brief.pptx",
+      "passed": true,
+      "note": "",
+      "ms": 3069.59,
+      "measurements": null
+    },
+    {
+      "group": "video",
+      "name": "service-clip.mp4",
+      "passed": true,
+      "note": "",
+      "ms": 81921.5,
+      "measurements": {
+        "target_frames": 24,
+        "missed_frames": 0
+      }
+    }
+  ]
+}

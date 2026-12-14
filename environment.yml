@@ -1,0 +1,6 @@
+name: codex_demo1
+channels:
+  - defaults
+dependencies:
+  - python=3.14.6
+  - pip

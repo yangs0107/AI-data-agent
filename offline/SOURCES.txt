@@ -1,0 +1,8 @@
+Windows x64 runtime for this release
+CPython 3.14.6 embedded distribution from the Python Software Foundation:
+https://www.python.org/downloads/release/python-3146/
+https://www.python.org/ftp/python/3.14.6/python-3.14.6-embed-amd64.zip
+Original archive SHA-256: df901e84a896ff1ee720ad03377e0c8d8c2244fda79808aeeaff6316df1cb75c
+The packaged python314._pth loads the application and pip wheel by relative path.
+Wheels and pip bootstrap come from PyPI. Each distribution contains its own notices.
+Six ONNX models are in backend/assets. See backend/assets/manifest.json and THIRD_PARTY_NOTICES.md.

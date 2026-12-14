@@ -1,0 +1,8 @@
+# Keep model manifests and source digests identical on Windows and Linux.
+* -text
+*.png binary
+*.mp4 binary
+*.xlsx binary
+*.docx binary
+*.pptx binary
+*.pdf binary
